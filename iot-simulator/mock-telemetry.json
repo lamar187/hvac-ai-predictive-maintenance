@@ -1,0 +1,75 @@
+[
+  {
+    "equipmentId": "RTU-101",
+    "equipmentType": "RTU",
+    "siteId": "SITE-ATL-01",
+    "timestamp": "2026-05-11T12:00:00.000Z",
+    "supplyAirTempF": 58.2,
+    "returnAirTempF": 74.1,
+    "compressorAmps": 18.4,
+    "fanVibrationIps": 0.11,
+    "filterPressureDropInWc": 0.92,
+    "runtimeHours": 3280,
+    "alarmCount24h": 0
+  },
+  {
+    "equipmentId": "WSHP-204",
+    "equipmentType": "WSHP",
+    "siteId": "SITE-ATL-01",
+    "timestamp": "2026-05-11T12:01:00.000Z",
+    "loopWaterTempF": 91.5,
+    "compressorAmps": 9.8,
+    "fanVibrationIps": 0.08,
+    "runtimeHours": 2140,
+    "alarmCount24h": 1
+  },
+  {
+    "equipmentId": "CH-01",
+    "equipmentType": "chiller",
+    "siteId": "SITE-ATL-01",
+    "timestamp": "2026-05-11T12:02:00.000Z",
+    "leavingWaterTempF": 48.7,
+    "enteringWaterTempF": 56.1,
+    "condenserApproachF": 8.9,
+    "compressorAmps": 242,
+    "runtimeHours": 9200,
+    "alarmCount24h": 2
+  },
+  {
+    "equipmentId": "BLR-01",
+    "equipmentType": "boiler",
+    "siteId": "SITE-ATL-01",
+    "timestamp": "2026-05-11T12:03:00.000Z",
+    "supplyWaterTempF": 178.4,
+    "returnWaterTempF": 151.2,
+    "stackTempF": 366,
+    "flameSignal": 91,
+    "runtimeHours": 6100,
+    "alarmCount24h": 0
+  },
+  {
+    "equipmentId": "PMP-03",
+    "equipmentType": "pump",
+    "siteId": "SITE-ATL-01",
+    "timestamp": "2026-05-11T12:04:00.000Z",
+    "dischargePressurePsi": 62,
+    "suctionPressurePsi": 31,
+    "motorAmps": 14.2,
+    "bearingTempF": 174.5,
+    "vibrationIps": 0.34,
+    "runtimeHours": 4875,
+    "alarmCount24h": 1
+  },
+  {
+    "equipmentId": "CT-02",
+    "equipmentType": "cooling_tower",
+    "siteId": "SITE-ATL-01",
+    "timestamp": "2026-05-11T12:05:00.000Z",
+    "basinTempF": 82.8,
+    "leavingWaterTempF": 79.9,
+    "fanVibrationIps": 0.31,
+    "conductivityUsCm": 2140,
+    "runtimeHours": 5520,
+    "alarmCount24h": 3
+  }
+]
